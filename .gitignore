@@ -1,0 +1,65 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+build/
+dist/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Old backup copies
+backups/
+*_backup.py
+
+# Python generated files
+__pycache__/
+*.pyc
+# Frontend environment secrets
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backup source files
+*_backup.*
+
+# TypeScript generated cache
+*.tsbuildinfo
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Backup folders
+backups/
